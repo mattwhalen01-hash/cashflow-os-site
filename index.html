@@ -97,6 +97,21 @@
   .pill { padding:6px 10px; border:1px solid var(--line); border-radius:999px; display:inline-block; margin:4px 6px 0 0; }
   footer { padding:48px 0 72px; color:var(--muted); }
 
+  /* === Fix hero right-hand card being too tall === */
+  header.hero .grid { align-items: start; }        /* stop grid stretching the row */
+  header.hero aside.panel {
+    align-self: start;                              /* card hugs its content */
+    padding: 16px 18px;                             /* slightly tighter */
+  }
+  header.hero aside.panel h2 { margin-bottom: 6px; }
+  header.hero aside.panel .list li { margin-bottom: 6px; line-height: 1.35; }
+  header.hero aside.panel p.small { margin-top: 8px; }
+
+  /* Make left column a bit wider on large screens */
+  @media (min-width:1100px){
+    header.hero .two { grid-template-columns: 1.3fr 1fr; }
+  }
+
   @media (max-width: 900px) {
     .two, .three { grid-template-columns: 1fr; }
     header.hero { padding-top:54px; }
@@ -372,3 +387,4 @@
   </footer>
 </body>
 </html>
+
