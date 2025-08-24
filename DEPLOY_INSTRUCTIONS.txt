@@ -1,0 +1,5 @@
+Deploy Instructions (updated 2025-08-22)
+1) Upload this zip in Netlify → Site → Deploys → Upload deploy.
+2) Replace https://calendly.com/your-link-here in index.html with your real link.
+3) Update _redirects for /book and /audit if you like short links.
+4) Paste your Loom iframe in the Demo section when ready.
